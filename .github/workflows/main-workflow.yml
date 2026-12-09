@@ -1,8 +1,8 @@
-name: Master Workflow
+name: Main Workflow
 on:
   push:
     branches:
-    - master
+    - main
 jobs:
   test:
     name: Test
